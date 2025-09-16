@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FFFFFF;
+  --muted: #F9FAFB;
+  --text: #111827;
+  --text-muted: #6B7280;
+  --border: #E5E7EB;
+}
+body { color: var(--text); background: var(--bg); }
+.container { @apply mx-auto px-4 md:px-6 lg:px-8; }
+.section { @apply py-16 md:py-24; }
+.h-card { @apply border border-[var(--border)] rounded-2xl p-6 bg-white shadow-sm; }
+.badge { @apply inline-flex items-center px-3 py-1 rounded-full border border-[var(--border)] text-sm; }
+.link { @apply text-accent hover:underline; }
+.btn { @apply inline-flex items-center justify-center rounded-xl px-4 py-2 bg-primary text-white hover:opacity-90 transition; }
+.btn-outline { @apply inline-flex items-center justify-center rounded-xl px-4 py-2 border border-[var(--border)] hover:bg-[var(--muted)] transition; }
+small.muted { color: var(--text-muted); }
